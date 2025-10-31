@@ -1,0 +1,14 @@
+=== Hasil Penghitungan Teks ===
+Jumlah Kata: 158
+Jumlah Karakter: 1112
+Jumlah Kalimat: 7
+Jumlah Paragraf: 4
+
+Teks Asli:
+Teknik Informatika adalah bidang ilmu yang mempelajari bagaimana komputer bekerja dan bagaimana manusia dapat memanfaatkannya untuk menyelesaikan berbagai permasalahan secara efektif dan efisien. Fokus utama bidang ini adalah pada pengolahan data menjadi informasi yang berguna melalui proses perancangan, pengembangan, dan penerapan sistem berbasis komputer.
+
+Mahasiswa Teknik Informatika mempelajari berbagai topik seperti pemrograman, algoritma, basis data, kecerdasan buatan (AI), jaringan komputer, keamanan siber, pengembangan aplikasi, dan rekayasa perangkat lunak. Ilmu ini menggabungkan konsep dari matematika, logika, dan teknik komputer untuk menghasilkan solusi teknologi yang inovatif.
+
+Dalam dunia kerja, lulusan Teknik Informatika memiliki peluang karier yang luas, seperti software developer, data analyst, web programmer, IT support, system analyst, AI engineer, hingga game developer. Mereka berperan penting dalam era digital saat ini karena hampir semua sektor dari pendidikan, kesehatan, pemerintahan, hingga bisnis bergantung pada teknologi informasi.
+
+Secara umum, Teknik Informatika tidak hanya berfokus pada bagaimana membuat teknologi, tetapi juga bagaimana teknologi tersebut dapat digunakan secara aman, efisien, dan bermanfaat bagi masyarakat.
